@@ -1,7 +1,7 @@
 {
 	"stageName": "<some cool name>",
 	"stageAuthor": "<your name>",
-	"stageLastUpdate": "2026.12.06-10.06.41",
+	"stageLastUpdate": "2026.12.07-15.12.40",
 	"propList": [
 		{
 			"propName": "faultline-adjustable",
@@ -11,8 +11,8 @@
 				{
 					"X": 0,
 					"Y": -0,
-					"Z": 0.7058219313621521,
-					"W": 0.7083892822265625
+					"Z": 0.70582187175750732,
+					"W": 0.70838940143585205
 				},
 				"Translation":
 				{
@@ -639,20 +639,20 @@
 			{
 				"Rotation":
 				{
-					"X": 0,
-					"Y": -0,
-					"Z": 0.70314425230026245,
-					"W": 0.71104723215103149
+					"X": -0,
+					"Y": 0,
+					"Z": -0.70880371332168579,
+					"W": 0.70540577173233032
 				},
 				"Translation":
 				{
-					"X": -544.91412353515625,
-					"Y": -1272.8731689453125,
+					"X": -532.80511474609375,
+					"Y": -189.492919921875,
 					"Z": 1
 				},
 				"Scale3D":
 				{
-					"X": 108.16114807128906,
+					"X": 100.428466796875,
 					"Y": 0.5,
 					"Z": 1
 				}
@@ -746,7 +746,7 @@
 				{
 					"X": -0,
 					"Y": 0,
-					"Z": -0.99999624490737915,
+					"Z": -0.99999618530273438,
 					"W": 0.0027283430099487305
 				},
 				"Translation":
@@ -851,7 +851,7 @@
 				{
 					"X": 0,
 					"Y": -0,
-					"Z": 0.0038420457858592272,
+					"Z": 0.0038420450873672962,
 					"W": 0.99999260902404785
 				},
 				"Translation":
@@ -961,8 +961,8 @@
 				},
 				"Translation":
 				{
-					"X": 363.41390991210938,
-					"Y": -169.02365112304688,
+					"X": 362.62161254882812,
+					"Y": -164.42173767089844,
 					"Z": 6
 				},
 				"Scale3D":
@@ -1484,9 +1484,9 @@
 				},
 				"Translation":
 				{
-					"X": -1360.190185546875,
-					"Y": -153.45086669921875,
-					"Z": 0.100341796875
+					"X": -1361.743408203125,
+					"Y": -190.51412963867188,
+					"Z": 0.10009765625
 				},
 				"Scale3D":
 				{
@@ -2410,8 +2410,8 @@
 				{
 					"X": 0,
 					"Y": -0,
-					"Z": 0.89879357814788818,
-					"W": 0.43837201595306396
+					"Z": 0.89879339933395386,
+					"W": 0.43837249279022217
 				},
 				"Translation":
 				{
@@ -2730,9 +2730,9 @@
 				},
 				"Translation":
 				{
-					"X": -1229.3748779296875,
-					"Y": -517.9501953125,
-					"Z": 0.100341796875
+					"X": -1229.6298828125,
+					"Y": -543.572998046875,
+					"Z": 0.10009765625
 				},
 				"Scale3D":
 				{
@@ -2935,14 +2935,14 @@
 				{
 					"X": 0,
 					"Y": -0,
-					"Z": 0.84339159727096558,
-					"W": 0.53729939460754395
+					"Z": 0.8433912992477417,
+					"W": 0.53729987144470215
 				},
 				"Translation":
 				{
-					"X": -1154.8297119140625,
-					"Y": -403.7501220703125,
-					"Z": 0.100341796875
+					"X": -1147.683349609375,
+					"Y": -426.16836547851562,
+					"Z": 0.10009765625
 				},
 				"Scale3D":
 				{
@@ -3039,15 +3039,15 @@
 				"Rotation":
 				{
 					"X": 0,
-					"Y": -0,
-					"Z": 0.37460434436798096,
-					"W": 0.92718476057052612
+					"Y": 0,
+					"Z": 0,
+					"W": 1
 				},
 				"Translation":
 				{
-					"X": 490.47195434570312,
-					"Y": -1146.8277587890625,
-					"Z": 0.100341796875
+					"X": -582.42327880859375,
+					"Y": -1188.6964111328125,
+					"Z": 0.10009765625
 				},
 				"Scale3D":
 				{
@@ -3056,8 +3056,8 @@
 					"Z": 1
 				}
 			},
-			"uniqueID": 4,
-			"activateIDs": [ 7 ],
+			"uniqueID": 63,
+			"activateIDs": [],
 			"groupID": [],
 			"zOffset": 0,
 			"customAdImageFilename": "",
@@ -3095,7 +3095,114 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
+			"paperModifierRotation":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"targetTextHeightOffset": 220,
+			"hasTargetTextChanged": false,
+			"customSecondaryColor":
+			{
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
+			},
+			"plateChoice": 0,
+			"rulerTipChoice": 0,
+			"rulerStyleChoice": 0,
+			"rulerThickness": 0,
+			"rulerFontSizeScale": 0,
+			"rulerTipChoice2": 0,
+			"paperChoice": 0,
+			"rulerTextPosition": 0,
+			"rulerTextOverride": "",
+			"rulerIgnoreFaceText": false,
+			"rackPattern": "000000",
+			"propOffset":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"fontSize": 6,
+			"hasCustomColor": true,
+			"propTags": [
+				"Steel",
+				"movable",
+				"popper",
+				"prop",
+				"Colorable",
+				"Activator"
+			]
+		},
+		{
+			"propName": "uspsa-popper",
+			"propTransform":
+			{
+				"Rotation":
+				{
+					"X": 0,
+					"Y": 0,
+					"Z": 0,
+					"W": 1
+				},
+				"Translation":
+				{
+					"X": -494.25677490234375,
+					"Y": -1191.3909912109375,
+					"Z": 0.10009765625
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"uniqueID": 64,
+			"activateIDs": [],
+			"groupID": [],
+			"zOffset": 0,
+			"customAdImageFilename": "",
+			"customAdImage": "",
+			"customColor":
+			{
+				"R": 0,
+				"G": 0,
+				"B": 1,
+				"A": 1
+			},
+			"waypointNumber": 0,
+			"waypointDelayDuration": 2,
+			"waypointStance": "walk",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"isLocked": false,
+			"customText": "P1",
+			"customPropDetails":
+			{
+				"customPropName": "",
+				"customPropGLBFilePath": "",
+				"customPropAuthor": ""
+			},
+			"sightlinePrecision": 0,
+			"customTextColor":
+			{
+				"R": 0.019999999552965164,
+				"G": 0.019999999552965164,
+				"B": 0.019999999552965164,
+				"A": 1
+			},
+			"swingerAngle": 90,
+			"portOpen": false,
+			"isRuler": false,
+			"fontSelection": 0,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -3202,7 +3309,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -3305,7 +3412,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -3358,9 +3465,9 @@
 				},
 				"Translation":
 				{
-					"X": -1381.312255859375,
-					"Y": -495.39263916015625,
-					"Z": 0.100341796875
+					"X": -1380.715576171875,
+					"Y": -526.72796630859375,
+					"Z": 0.10009765625
 				},
 				"Scale3D":
 				{
@@ -3408,7 +3515,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -3456,14 +3563,14 @@
 				{
 					"X": -0,
 					"Y": 0,
-					"Z": -0.58778369426727295,
-					"W": 0.80901813507080078
+					"Z": -0.58778351545333862,
+					"W": 0.80901825428009033
 				},
 				"Translation":
 				{
-					"X": -1424.4404296875,
-					"Y": -281.7132568359375,
-					"Z": 0.100341796875
+					"X": -1422.5814208984375,
+					"Y": -316.14517211914062,
+					"Z": 0.10009765625
 				},
 				"Scale3D":
 				{
@@ -3511,7 +3618,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -3559,8 +3666,8 @@
 				{
 					"X": 0,
 					"Y": -0,
-					"Z": 0.31730520725250244,
-					"W": 0.94832348823547363
+					"Z": 0.3173048198223114,
+					"W": 0.94832360744476318
 				},
 				"Translation":
 				{
@@ -3614,7 +3721,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -3717,7 +3824,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -3765,14 +3872,14 @@
 				{
 					"X": -0,
 					"Y": 0,
-					"Z": -0.6360771656036377,
-					"W": 0.77162545919418335
+					"Z": -0.63607698678970337,
+					"W": 0.7716255784034729
 				},
 				"Translation":
 				{
-					"X": -1370.6739501953125,
-					"Y": -638.2078857421875,
-					"Z": 0.100341796875
+					"X": -1394.93798828125,
+					"Y": -713.54046630859375,
+					"Z": 0.10009765625
 				},
 				"Scale3D":
 				{
@@ -3820,7 +3927,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -3923,7 +4030,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -4026,7 +4133,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -4129,7 +4236,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -4177,8 +4284,8 @@
 				{
 					"X": 0,
 					"Y": -0,
-					"Z": 0.43837189674377441,
-					"W": 0.89879369735717773
+					"Z": 0.43837234377861023,
+					"W": 0.89879345893859863
 				},
 				"Translation":
 				{
@@ -4232,7 +4339,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -4273,21 +4380,21 @@
 			]
 		},
 		{
-			"propName": "targetsusa-bobber",
+			"propName": "uspsa-full-target",
 			"propTransform":
 			{
 				"Rotation":
 				{
 					"X": -0,
 					"Y": 0,
-					"Z": -0.34202012419700623,
-					"W": 0.93969261646270752
+					"Z": -0.34201815724372864,
+					"W": 0.93969333171844482
 				},
 				"Translation":
 				{
-					"X": -1016.3944091796875,
-					"Y": -1115.8165283203125,
-					"Z": 0.100341796875
+					"X": -992.81475830078125,
+					"Y": -1092.906494140625,
+					"Z": 0.10009765625
 				},
 				"Scale3D":
 				{
@@ -4296,113 +4403,7 @@
 					"Z": 1
 				}
 			},
-			"uniqueID": 7,
-			"activateIDs": [],
-			"groupID": [],
-			"zOffset": 0,
-			"customAdImageFilename": "",
-			"customAdImage": "",
-			"customColor":
-			{
-				"R": 1,
-				"G": 1,
-				"B": 1,
-				"A": 1
-			},
-			"waypointNumber": 0,
-			"waypointDelayDuration": 2,
-			"waypointStance": "walk",
-			"width": 1,
-			"height": 1,
-			"depth": 1,
-			"isLocked": false,
-			"customText": "B1",
-			"customPropDetails":
-			{
-				"customPropName": "",
-				"customPropGLBFilePath": "",
-				"customPropAuthor": ""
-			},
-			"sightlinePrecision": 0,
-			"customTextColor":
-			{
-				"R": 0.019999999552965164,
-				"G": 0.019999999552965164,
-				"B": 0.019999999552965164,
-				"A": 1
-			},
-			"swingerAngle": 0,
-			"portOpen": false,
-			"isRuler": false,
-			"fontSelection": 0,
-			"isShowTargetText": true,
-			"paperModifierRotation":
-			{
-				"X": 0,
-				"Y": 0,
-				"Z": 0
-			},
-			"targetTextHeightOffset": 220,
-			"hasTargetTextChanged": false,
-			"customSecondaryColor":
-			{
-				"R": 1,
-				"G": 1,
-				"B": 1,
-				"A": 1
-			},
-			"plateChoice": 0,
-			"rulerTipChoice": 0,
-			"rulerStyleChoice": 0,
-			"rulerThickness": 0,
-			"rulerFontSizeScale": 0,
-			"rulerTipChoice2": 0,
-			"paperChoice": 0,
-			"rulerTextPosition": 0,
-			"rulerTextOverride": "",
-			"rulerIgnoreFaceText": false,
-			"rackPattern": "000000",
-			"propOffset":
-			{
-				"X": 0,
-				"Y": 0,
-				"Z": 0
-			},
-			"fontSize": 6,
-			"hasCustomColor": false,
-			"propTags": [
-				"paper",
-				"movable",
-				"bobber",
-				"prop",
-				"Activatable"
-			]
-		},
-		{
-			"propName": "uspsa-tux",
-			"propTransform":
-			{
-				"Rotation":
-				{
-					"X": 0,
-					"Y": 0,
-					"Z": 0,
-					"W": 1
-				},
-				"Translation":
-				{
-					"X": -514.78106689453125,
-					"Y": -1275.01513671875,
-					"Z": 0.100341796875
-				},
-				"Scale3D":
-				{
-					"X": 1,
-					"Y": 1,
-					"Z": 1
-				}
-			},
-			"uniqueID": 25,
+			"uniqueID": 74,
 			"activateIDs": [],
 			"groupID": [],
 			"zOffset": 0,
@@ -4422,7 +4423,7 @@
 			"height": 1,
 			"depth": 1,
 			"isLocked": false,
-			"customText": " T6",
+			"customText": " T4",
 			"customPropDetails":
 			{
 				"customPropName": "",
@@ -4441,12 +4442,12 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
 				"Y": 0,
-				"Z": 0
+				"Z": -40
 			},
 			"targetTextHeightOffset": 220,
 			"hasTargetTextChanged": false,
@@ -4489,8 +4490,8 @@
 				{
 					"X": 0,
 					"Y": -0,
-					"Z": 0.36650115251541138,
-					"W": 0.93041759729385376
+					"Z": 0.36650142073631287,
+					"W": 0.93041747808456421
 				},
 				"Translation":
 				{
@@ -4544,7 +4545,7 @@
 			"portOpen": false,
 			"isRuler": false,
 			"fontSelection": 0,
-			"isShowTargetText": true,
+			"isShowTargetText": false,
 			"paperModifierRotation":
 			{
 				"X": 0,
@@ -4592,7 +4593,7 @@
 				{
 					"X": 0,
 					"Y": -0,
-					"Z": 0.3826833963394165,
+					"Z": 0.38268336653709412,
 					"W": 0.92387956380844116
 				},
 				"Translation":
@@ -4721,10 +4722,10 @@
 			"customAdImage": "",
 			"customColor":
 			{
-				"R": 0,
-				"G": 0,
-				"B": 0,
-				"A": 0
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
 			},
 			"waypointNumber": 0,
 			"waypointDelayDuration": 2,
@@ -4792,9 +4793,745 @@
 				"prop",
 				"PaperModifier"
 			]
+		},
+		{
+			"propName": "uspsa-mini-popper",
+			"propTransform":
+			{
+				"Rotation":
+				{
+					"X": 0,
+					"Y": 0,
+					"Z": 0,
+					"W": 1
+				},
+				"Translation":
+				{
+					"X": -537.506103515625,
+					"Y": -1210.5703125,
+					"Z": 0.100341796875
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"uniqueID": 65,
+			"activateIDs": [],
+			"groupID": [],
+			"zOffset": 0,
+			"customAdImageFilename": "",
+			"customAdImage": "",
+			"customColor":
+			{
+				"R": 0,
+				"G": 0,
+				"B": 1,
+				"A": 1
+			},
+			"waypointNumber": 0,
+			"waypointDelayDuration": 2,
+			"waypointStance": "walk",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"isLocked": false,
+			"customText": "P1",
+			"customPropDetails":
+			{
+				"customPropName": "",
+				"customPropGLBFilePath": "",
+				"customPropAuthor": ""
+			},
+			"sightlinePrecision": 0,
+			"customTextColor":
+			{
+				"R": 0.019999999552965164,
+				"G": 0.019999999552965164,
+				"B": 0.019999999552965164,
+				"A": 1
+			},
+			"swingerAngle": 90,
+			"portOpen": false,
+			"isRuler": false,
+			"fontSelection": 0,
+			"isShowTargetText": false,
+			"paperModifierRotation":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"targetTextHeightOffset": 220,
+			"hasTargetTextChanged": false,
+			"customSecondaryColor":
+			{
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
+			},
+			"plateChoice": 0,
+			"rulerTipChoice": 0,
+			"rulerStyleChoice": 0,
+			"rulerThickness": 0,
+			"rulerFontSizeScale": 0,
+			"rulerTipChoice2": 0,
+			"paperChoice": 0,
+			"rulerTextPosition": 0,
+			"rulerTextOverride": "",
+			"rulerIgnoreFaceText": false,
+			"rackPattern": "000000",
+			"propOffset":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"fontSize": 6,
+			"hasCustomColor": true,
+			"propTags": [
+				"Steel",
+				"movable",
+				"popper",
+				"prop",
+				"Colorable",
+				"Activator"
+			]
+		},
+		{
+			"propName": "uspsa-mini-popper",
+			"propTransform":
+			{
+				"Rotation":
+				{
+					"X": 0,
+					"Y": -0,
+					"Z": 0.27563795447349548,
+					"W": 0.96126151084899902
+				},
+				"Translation":
+				{
+					"X": 428.1656494140625,
+					"Y": -1167.23828125,
+					"Z": 0.10009765625
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"uniqueID": 69,
+			"activateIDs": [],
+			"groupID": [],
+			"zOffset": 0,
+			"customAdImageFilename": "",
+			"customAdImage": "",
+			"customColor":
+			{
+				"R": 0,
+				"G": 0,
+				"B": 1,
+				"A": 1
+			},
+			"waypointNumber": 0,
+			"waypointDelayDuration": 2,
+			"waypointStance": "walk",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"isLocked": false,
+			"customText": "P1",
+			"customPropDetails":
+			{
+				"customPropName": "",
+				"customPropGLBFilePath": "",
+				"customPropAuthor": ""
+			},
+			"sightlinePrecision": 0,
+			"customTextColor":
+			{
+				"R": 0.019999999552965164,
+				"G": 0.019999999552965164,
+				"B": 0.019999999552965164,
+				"A": 1
+			},
+			"swingerAngle": 90,
+			"portOpen": false,
+			"isRuler": false,
+			"fontSelection": 0,
+			"isShowTargetText": false,
+			"paperModifierRotation":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"targetTextHeightOffset": 220,
+			"hasTargetTextChanged": false,
+			"customSecondaryColor":
+			{
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
+			},
+			"plateChoice": 0,
+			"rulerTipChoice": 0,
+			"rulerStyleChoice": 0,
+			"rulerThickness": 0,
+			"rulerFontSizeScale": 0,
+			"rulerTipChoice2": 0,
+			"paperChoice": 0,
+			"rulerTextPosition": 0,
+			"rulerTextOverride": "",
+			"rulerIgnoreFaceText": false,
+			"rackPattern": "000000",
+			"propOffset":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"fontSize": 6,
+			"hasCustomColor": true,
+			"propTags": [
+				"Steel",
+				"movable",
+				"popper",
+				"prop",
+				"Colorable",
+				"Activator"
+			]
+		},
+		{
+			"propName": "uspsa-mini-popper",
+			"propTransform":
+			{
+				"Rotation":
+				{
+					"X": 0,
+					"Y": -0,
+					"Z": 0.30901595950126648,
+					"W": 0.9510568380355835
+				},
+				"Translation":
+				{
+					"X": 489.43292236328125,
+					"Y": -1133.6337890625,
+					"Z": 0.10009765625
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"uniqueID": 70,
+			"activateIDs": [],
+			"groupID": [],
+			"zOffset": 0,
+			"customAdImageFilename": "",
+			"customAdImage": "",
+			"customColor":
+			{
+				"R": 0,
+				"G": 0,
+				"B": 1,
+				"A": 1
+			},
+			"waypointNumber": 0,
+			"waypointDelayDuration": 2,
+			"waypointStance": "walk",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"isLocked": false,
+			"customText": "P1",
+			"customPropDetails":
+			{
+				"customPropName": "",
+				"customPropGLBFilePath": "",
+				"customPropAuthor": ""
+			},
+			"sightlinePrecision": 0,
+			"customTextColor":
+			{
+				"R": 0.019999999552965164,
+				"G": 0.019999999552965164,
+				"B": 0.019999999552965164,
+				"A": 1
+			},
+			"swingerAngle": 90,
+			"portOpen": false,
+			"isRuler": false,
+			"fontSelection": 0,
+			"isShowTargetText": false,
+			"paperModifierRotation":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"targetTextHeightOffset": 220,
+			"hasTargetTextChanged": false,
+			"customSecondaryColor":
+			{
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
+			},
+			"plateChoice": 0,
+			"rulerTipChoice": 0,
+			"rulerStyleChoice": 0,
+			"rulerThickness": 0,
+			"rulerFontSizeScale": 0,
+			"rulerTipChoice2": 0,
+			"paperChoice": 0,
+			"rulerTextPosition": 0,
+			"rulerTextOverride": "",
+			"rulerIgnoreFaceText": false,
+			"rackPattern": "000000",
+			"propOffset":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"fontSize": 6,
+			"hasCustomColor": true,
+			"propTags": [
+				"Steel",
+				"movable",
+				"popper",
+				"prop",
+				"Colorable",
+				"Activator"
+			]
+		},
+		{
+			"propName": "one-X-vertical",
+			"propTransform":
+			{
+				"Rotation":
+				{
+					"X": 0,
+					"Y": 0,
+					"Z": 0,
+					"W": 1
+				},
+				"Translation":
+				{
+					"X": -362.04586791992188,
+					"Y": -198.26934814453125,
+					"Z": 135.95330810546875
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"uniqueID": 68,
+			"activateIDs": [],
+			"groupID": [],
+			"zOffset": 0,
+			"customAdImageFilename": "",
+			"customAdImage": "",
+			"customColor":
+			{
+				"R": 1,
+				"G": 0,
+				"B": 0,
+				"A": 1
+			},
+			"waypointNumber": 0,
+			"waypointDelayDuration": 2,
+			"waypointStance": "walk",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"isLocked": false,
+			"customText": "walk",
+			"customPropDetails":
+			{
+				"customPropName": "",
+				"customPropGLBFilePath": "",
+				"customPropAuthor": ""
+			},
+			"sightlinePrecision": 0,
+			"customTextColor":
+			{
+				"R": 0.019999999552965164,
+				"G": 0.019999999552965164,
+				"B": 0.019999999552965164,
+				"A": 1
+			},
+			"swingerAngle": 90,
+			"portOpen": false,
+			"isRuler": false,
+			"fontSelection": 0,
+			"isShowTargetText": true,
+			"paperModifierRotation":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"targetTextHeightOffset": 220,
+			"hasTargetTextChanged": false,
+			"customSecondaryColor":
+			{
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
+			},
+			"plateChoice": 0,
+			"rulerTipChoice": 0,
+			"rulerStyleChoice": 0,
+			"rulerThickness": 0,
+			"rulerFontSizeScale": 0,
+			"rulerTipChoice2": 0,
+			"paperChoice": 0,
+			"rulerTextPosition": 0,
+			"rulerTextOverride": "",
+			"rulerIgnoreFaceText": false,
+			"rackPattern": "000000",
+			"propOffset":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"fontSize": 6,
+			"hasCustomColor": true,
+			"propTags": [
+				"prop",
+				"Colorable"
+			]
+		},
+		{
+			"propName": "plate-rect-18x24",
+			"propTransform":
+			{
+				"Rotation":
+				{
+					"X": -0,
+					"Y": 0,
+					"Z": -0.38268342614173889,
+					"W": 0.92387950420379639
+				},
+				"Translation":
+				{
+					"X": -944.05706787109375,
+					"Y": -1083.0064697265625,
+					"Z": 85.10009765625
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"uniqueID": 75,
+			"activateIDs": [],
+			"groupID": [],
+			"zOffset": 85,
+			"customAdImageFilename": "",
+			"customAdImage": "",
+			"customColor":
+			{
+				"R": 0,
+				"G": 0,
+				"B": 0,
+				"A": 1
+			},
+			"waypointNumber": 0,
+			"waypointDelayDuration": 2,
+			"waypointStance": "walk",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"isLocked": false,
+			"customText": "walk",
+			"customPropDetails":
+			{
+				"customPropName": "",
+				"customPropGLBFilePath": "",
+				"customPropAuthor": ""
+			},
+			"sightlinePrecision": 0,
+			"customTextColor":
+			{
+				"R": 0.019999999552965164,
+				"G": 0.019999999552965164,
+				"B": 0.019999999552965164,
+				"A": 1
+			},
+			"swingerAngle": 90,
+			"portOpen": false,
+			"isRuler": false,
+			"fontSelection": 0,
+			"isShowTargetText": true,
+			"paperModifierRotation":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"targetTextHeightOffset": 220,
+			"hasTargetTextChanged": false,
+			"customSecondaryColor":
+			{
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
+			},
+			"plateChoice": 0,
+			"rulerTipChoice": 0,
+			"rulerStyleChoice": 0,
+			"rulerThickness": 0,
+			"rulerFontSizeScale": 0,
+			"rulerTipChoice2": 0,
+			"paperChoice": 0,
+			"rulerTextPosition": 0,
+			"rulerTextOverride": "",
+			"rulerIgnoreFaceText": false,
+			"rackPattern": "000000",
+			"propOffset":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"fontSize": 6,
+			"hasCustomColor": true,
+			"propTags": [
+				"movable",
+				"prop",
+				"Colorable"
+			]
+		},
+		{
+			"propName": "plate-rect-18x24",
+			"propTransform":
+			{
+				"Rotation":
+				{
+					"X": -0,
+					"Y": 0,
+					"Z": -0.38268342614173889,
+					"W": 0.92387950420379639
+				},
+				"Translation":
+				{
+					"X": -995.05328369140625,
+					"Y": -1037.7637939453125,
+					"Z": 85.10009765625
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"uniqueID": 71,
+			"activateIDs": [],
+			"groupID": [],
+			"zOffset": 85,
+			"customAdImageFilename": "",
+			"customAdImage": "",
+			"customColor":
+			{
+				"R": 0,
+				"G": 0,
+				"B": 0,
+				"A": 1
+			},
+			"waypointNumber": 0,
+			"waypointDelayDuration": 2,
+			"waypointStance": "walk",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"isLocked": false,
+			"customText": "walk",
+			"customPropDetails":
+			{
+				"customPropName": "",
+				"customPropGLBFilePath": "",
+				"customPropAuthor": ""
+			},
+			"sightlinePrecision": 0,
+			"customTextColor":
+			{
+				"R": 0.019999999552965164,
+				"G": 0.019999999552965164,
+				"B": 0.019999999552965164,
+				"A": 1
+			},
+			"swingerAngle": 90,
+			"portOpen": false,
+			"isRuler": false,
+			"fontSelection": 0,
+			"isShowTargetText": true,
+			"paperModifierRotation":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"targetTextHeightOffset": 220,
+			"hasTargetTextChanged": false,
+			"customSecondaryColor":
+			{
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
+			},
+			"plateChoice": 0,
+			"rulerTipChoice": 0,
+			"rulerStyleChoice": 0,
+			"rulerThickness": 0,
+			"rulerFontSizeScale": 0,
+			"rulerTipChoice2": 0,
+			"paperChoice": 0,
+			"rulerTextPosition": 0,
+			"rulerTextOverride": "",
+			"rulerIgnoreFaceText": false,
+			"rackPattern": "000000",
+			"propOffset":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"fontSize": 6,
+			"hasCustomColor": true,
+			"propTags": [
+				"movable",
+				"prop",
+				"Colorable"
+			]
+		},
+		{
+			"propName": "plate-rect-18x24",
+			"propTransform":
+			{
+				"Rotation":
+				{
+					"X": -0,
+					"Y": 0,
+					"Z": -0.38268342614173889,
+					"W": 0.92387950420379639
+				},
+				"Translation":
+				{
+					"X": -1015.3862915039062,
+					"Y": -1122.4622802734375,
+					"Z": 85.10009765625
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"uniqueID": 76,
+			"activateIDs": [],
+			"groupID": [],
+			"zOffset": 85,
+			"customAdImageFilename": "",
+			"customAdImage": "",
+			"customColor":
+			{
+				"R": 0,
+				"G": 0,
+				"B": 0,
+				"A": 1
+			},
+			"waypointNumber": 0,
+			"waypointDelayDuration": 2,
+			"waypointStance": "walk",
+			"width": 1,
+			"height": 1,
+			"depth": 1,
+			"isLocked": false,
+			"customText": "walk",
+			"customPropDetails":
+			{
+				"customPropName": "",
+				"customPropGLBFilePath": "",
+				"customPropAuthor": ""
+			},
+			"sightlinePrecision": 0,
+			"customTextColor":
+			{
+				"R": 0.019999999552965164,
+				"G": 0.019999999552965164,
+				"B": 0.019999999552965164,
+				"A": 1
+			},
+			"swingerAngle": 90,
+			"portOpen": false,
+			"isRuler": false,
+			"fontSelection": 0,
+			"isShowTargetText": true,
+			"paperModifierRotation":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"targetTextHeightOffset": 220,
+			"hasTargetTextChanged": false,
+			"customSecondaryColor":
+			{
+				"R": 1,
+				"G": 1,
+				"B": 1,
+				"A": 1
+			},
+			"plateChoice": 0,
+			"rulerTipChoice": 0,
+			"rulerStyleChoice": 0,
+			"rulerThickness": 0,
+			"rulerFontSizeScale": 0,
+			"rulerTipChoice2": 0,
+			"paperChoice": 0,
+			"rulerTextPosition": 0,
+			"rulerTextOverride": "",
+			"rulerIgnoreFaceText": false,
+			"rackPattern": "000000",
+			"propOffset":
+			{
+				"X": 0,
+				"Y": 0,
+				"Z": 0
+			},
+			"fontSize": 6,
+			"hasCustomColor": true,
+			"propTags": [
+				"movable",
+				"prop",
+				"Colorable"
+			]
 		}
 	],
-	"stageBrief": "Welcome to stage <stage-name>. My name is <designer-name> and I am the CRO for this stage.\r\n\r\n<stage-name> is a <num-rounds> round, <num-points> point <scoring-type> <course-type> course. There are <num-paper> <paper-type> targets and <num-steel> steel with <num-noshoot> no-shoot targets. The start signal is audible.\r\n\r\n<start-position>\r\n\r\n<procedure>",
+	"stageBrief": "Welcome to stage <some cool name>. My name is <your name> and I am the CRO for this stage.\r\n\r\n<some cool name> is a 0 round, 0 point COMSTOCK <stage-size> course. There are 0 <metric/classic> targets and 0 steel. The start signal is audible.\r\n\r\nThe start position is standing anywhere in the shooting area, facing down range with wrists below belt. Handgun is loaded and holstered.\r\nPCC start position is standing anywhere in the shooting area, facing down range, stock on belt, safety on, muzzle pointed down range, loaded carbine held in both hands with safety on.\r\n\r\nOn the audible start signal, engage all targets from within the shooting area. Best two hits on paper and steel must fall to score.",
 	"buildInstructions": "<Put any build instructions here for the build crew>",
 	"numPaper": 0,
 	"numSteel": 0,
@@ -4966,7 +5703,7 @@
 		"ismocLogoCenter": "",
 		"customLayoutImage": "",
 		"customBottomBarImage": "",
-		"genericLogo": "",
+		"genericLogo": "blank",
 		"pcslLogoMain": "",
 		"pcslLogoPage2-01": "",
 		"pcslLogoPage2-02": "",
@@ -4980,7 +5717,7 @@
 	"muzzleSafe": "180-degree plane",
 	"distances": "x yards",
 	"concealment": 0,
-	"cameraSelection": 0,
+	"cameraSelection": 2,
 	"templateSelection": 0,
 	"celShadingSelection": 0,
 	"simpleBGSelection": 0,
@@ -5012,6 +5749,92 @@
 			"camName": "Default",
 			"camPerspective": "Perspective",
 			"camSequenceNo": 0,
+			"camCelShade": false,
+			"camSimplify": false,
+			"camTop2DView": false,
+			"camSizeX": 3840,
+			"camSizeY": 2160,
+			"camTextFaceCamera": false,
+			"camFilter": "None",
+			"camNotes": "",
+			"normalizeText": false,
+			"contrastSetting": 1,
+			"gammaSetting": 1,
+			"showLegend": false,
+			"hideMarkers": false,
+			"hideGrid": false,
+			"camSettingsVersion": 2
+		},
+		{
+			"camLocation":
+			{
+				"Rotation":
+				{
+					"X": 0.3359062671661377,
+					"Y": 0.36086386442184448,
+					"Z": -0.5927848219871521,
+					"W": 0.63682830333709717
+				},
+				"Translation":
+				{
+					"X": -414.19281005859375,
+					"Y": 701.68841552734375,
+					"Z": 1934.9622802734375
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"camFOV": 90,
+			"camName": "Top",
+			"camPerspective": "perspective",
+			"camSequenceNo": 1,
+			"camCelShade": false,
+			"camSimplify": false,
+			"camTop2DView": false,
+			"camSizeX": 3840,
+			"camSizeY": 2160,
+			"camTextFaceCamera": false,
+			"camFilter": "None",
+			"camNotes": "",
+			"normalizeText": false,
+			"contrastSetting": 1,
+			"gammaSetting": 1,
+			"showLegend": false,
+			"hideMarkers": false,
+			"hideGrid": false,
+			"camSettingsVersion": 2
+		},
+		{
+			"camLocation":
+			{
+				"Rotation":
+				{
+					"X": 0.25616288185119629,
+					"Y": 0.14819881319999695,
+					"Z": -0.82680833339691162,
+					"W": 0.47833633422851562
+				},
+				"Translation":
+				{
+					"X": -492.055908203125,
+					"Y": -415.75732421875,
+					"Z": 564.85260009765625
+				},
+				"Scale3D":
+				{
+					"X": 1,
+					"Y": 1,
+					"Z": 1
+				}
+			},
+			"camFOV": 90,
+			"camName": "Tux",
+			"camPerspective": "perspective",
+			"camSequenceNo": 1,
 			"camCelShade": false,
 			"camSimplify": false,
 			"camTop2DView": false,
